@@ -1,4 +1,6 @@
-﻿
+﻿Console.WriteLine("Nama: Muhammad Thariq Hakim");
+
+
 Wizard wizardA = new Wizard("Mak Lampir", 5);
 Wizard wizardB = new Wizard("Nirmala", 10);
 
